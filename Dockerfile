@@ -1,0 +1,1 @@
+FROM robinmanuelthiel/speedtest:latest
